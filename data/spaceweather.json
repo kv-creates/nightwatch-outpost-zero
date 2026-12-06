@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-06T02:45:00.000Z",
-  "pfu": 0.21732473373413086,
-  "kp": 3,
-  "flux": 6.80697496591165e-7,
-  "wind": 436,
-  "alert": "WARNING: Geomagnetic K-index of 4 expected"
+  "fetchedAt": "2026-12-06T11:05:00.000Z",
+  "pfu": 0.2595049738883972,
+  "kp": 0.67,
+  "flux": 6.972213668632321e-7,
+  "wind": 366,
+  "alert": "ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu"
 }
