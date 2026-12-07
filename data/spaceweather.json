@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-07T01:15:00.000Z",
-  "pfu": 0.23893702030181885,
-  "kp": 0,
-  "flux": 5.138912797519879e-7,
-  "wind": 580,
-  "alert": "ALERT: Type II Radio Emission"
+  "fetchedAt": "2026-12-07T10:00:00.000Z",
+  "pfu": 0.24931339919567108,
+  "kp": 1,
+  "flux": 5.220790058046987e-7,
+  "wind": 544,
+  "alert": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000p"
 }
