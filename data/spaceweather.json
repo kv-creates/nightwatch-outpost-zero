@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-09T06:10:00.000Z",
-  "pfu": 0.25697705149650574,
+  "fetchedAt": "2026-12-09T21:20:00.000Z",
+  "pfu": 0.28111422061920166,
   "kp": 0,
-  "flux": 4.5301820250642777e-7,
-  "wind": 437,
+  "flux": 4.899476948594383e-7,
+  "wind": 425,
   "alert": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000p"
 }
