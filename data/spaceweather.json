@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-29T19:20:00.000Z",
-  "pfu": 0.2324722409248352,
-  "kp": 2.67,
-  "flux": 5.198942858442024e-7,
-  "wind": 620,
-  "alert": "WARNING: Geomagnetic K-index of 5 expected"
+  "fetchedAt": "2026-12-30T00:45:00.000Z",
+  "pfu": 0.24812741577625275,
+  "kp": 3.33,
+  "flux": 3.457566606357432e-7,
+  "wind": 621,
+  "alert": null
 }
