@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-30T21:35:00.000Z",
-  "pfu": 0.30222198367118835,
-  "kp": 1,
-  "flux": 5.000278520128631e-7,
-  "wind": 544,
-  "alert": "ALERT: Type II Radio Emission"
+  "fetchedAt": "2026-12-31T01:55:00.000Z",
+  "pfu": 0.26735827326774597,
+  "kp": 3,
+  "flux": 8.355698923878663e-7,
+  "wind": 550,
+  "alert": "EXTENDED WARNING: Geomagnetic K-index of 4 expected"
 }
